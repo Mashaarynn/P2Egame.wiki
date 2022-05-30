@@ -50,6 +50,4 @@ The  can support both fungible and (NFTs) to attract more game users and maintai
 
 The Play to earn games development benefits from military-tier safety security features developed by a skilled expert team that ensures that the gaming product is tamper-proof & detection mechanisms to suppress any kind of malicious activity.
 
-[Play to earn games development company](https://www.blockchainappsdeveloper.com/play-to-earn-game-development)
-
 Suppose you have followed this trend and have decided to step up your gaming business idea of a Play to earn games development with NFTs; congratulations! Yet, if you are short of the required expertise, do not wait away from reaching a [Play to earn games development company](https://www.blockchainappsdeveloper.com/play-to-earn-game-development) that has expertise in developing such NFT-based play-to-earn games to develop your gaming idea a reality.
